@@ -250,7 +250,7 @@ const projectsRaw = [
     genre: "Tile game",
     role: "Gameplay Systems Engineer",
     description:
-      "I spent one year on this game and wrote **more than 45,000 lines of code**. The match starts with an **animated 3D table**: tile shuffling, wall building, dealer selection with dice and the full **Charleston**. Then it changes to a **touch-friendly 2D board**. The **hand validation engine** supports **NMJL 2025 and 2026 cards**. The game has **three AI personalities** that adapt to your results, Joker exchanges and false-Mahjong detection. Scores and standings continue across sessions. The game also has **daily, weekly and practice modes**, global leaderboards, login rewards and a multi-currency economy with **subscriptions, rewarded ads and a MahjCredits store**. This economy *includes a paid in-game hint system.*",
+      "I spent one year on this game and wrote **more than 50,000 lines of code**. The match starts with an **animated 3D table**: tile shuffling, wall building, dealer selection with dice and the full **Charleston**. Then it changes to a **touch-friendly 2D board**. The **hand validation engine** supports **NMJL 2025 and 2026 cards**. The game has **three AI personalities** that adapt to your results, Joker exchanges and false-Mahjong detection. Scores and standings continue across sessions. The game also has **daily, weekly and practice modes**, global leaderboards, login rewards and a multi-currency economy with **subscriptions, rewarded ads and a MahjCredits store**. This economy *includes a paid in-game hint system.*",
     status: "Live",
     accent: "amber",
     media: [
@@ -666,7 +666,7 @@ export const experience = [
     current: true,
     points: [
       "**Patient VR**: Gesture-driven rehabilitation sessions for sports, driving and breathing. The work includes hand tracking, art, VFX and Quest performance.",
-      "**Mahjong**: A hand validation engine of more than 45,000 lines for NMJL 2025 and 2026 cards, three adaptive AI personalities and a coin economy.",
+      "**Mahjong**: A hand validation engine of more than 50,000 lines for NMJL 2025 and 2026 cards, three adaptive AI personalities and a coin economy.",
       "**Drone Simulator**: Checkpoint missions and a replay system that records and re-runs each session. Trainers can review the session from several cameras.",
       "**Eternity**: An HDRP cinematic drive from a quiet road, through a liquid portal, into a galaxy.",
       "**Exloris**: A Nile exploration learning app with a 3D world, voice-over dialogue and guided progression.",
