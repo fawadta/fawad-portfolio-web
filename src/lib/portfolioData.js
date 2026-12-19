@@ -329,8 +329,14 @@ const projectsRaw = [
     status: "Shipped",
     accent: "amber",
     link: null,
-    image:
-      "https://media.base44.com/images/public/6ad311f27fbd660ad2000e18/3f8547602_generated_image.png",
+    media: [
+      {
+        label: "Scene",
+        image:
+          "https://media.base44.com/images/public/6ad311f27fbd660ad2000e18/3f8547602_generated_image.png",
+      },
+      { label: "Video", video: "https://youtu.be/1PDi-UdnPX4" },
+    ],
   },
   {
     id: "epu-vaccination",
